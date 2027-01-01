@@ -8,7 +8,8 @@ from models import PingGeminiResponse
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_MODEL = "gemini-flash-latest"
+# The SDK calls the stable v1 API, which does not serve the "-latest" aliases.
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 REQUEST_TIMEOUT_MS = 30_000
 PING_PROMPT = "Reply with one short, friendly sentence confirming you are online."
 

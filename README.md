@@ -18,7 +18,7 @@ Copy-Item .env.example .env      # then set GEMINI_API_KEY in .env
 uvicorn main:app --reload
 ```
 
-Set `GEMINI_MODEL` in `.env` to override the default model (`gemini-flash-latest`).
+Set `GEMINI_MODEL` in `.env` to override the default model (`gemini-3.5-flash-lite`).
 
 ### Frontend (http://localhost:5173)
 
